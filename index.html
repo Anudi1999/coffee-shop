@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean - Coffee Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <i class="fas fa-coffee"></i>
+                <span>Brew & Bean</span>
+            </div>
+            <div class="header-actions">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <h1>Welcome to Brew & Bean</h1>
+            <p>Discover the perfect blend of tradition and innovation</p>
+            <button class="cta-btn">Order Now</button>
+        </div>
+                        <div class="hero-image">
+                    <div class="coffee-avatar">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2>What would you like?</h2>
+        <div class="category-grid">
+            <div class="category-card active" data-category="all">
+                <i class="fas fa-coffee"></i>
+                <span>All</span>
+            </div>
+            <div class="category-card" data-category="coffee">
+                <i class="fas fa-mug-hot"></i>
+                <span>Coffee</span>
+            </div>
+            <div class="category-card" data-category="tea">
+                <i class="fas fa-leaf"></i>
+                <span>Tea</span>
+            </div>
+            <div class="category-card" data-category="pastry">
+                <i class="fas fa-birthday-cake"></i>
+                <span>Pastries</span>
+            </div>
+            <div class="category-card" data-category="snacks">
+                <i class="fas fa-cookie-bite"></i>
+                <span>Snacks</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="menu tab-content active" id="menuTab">
+        <div class="menu-header">
+            <h2>Popular Items</h2>
+            <button class="view-all-btn">View All</button>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+            <!-- Menu items will be populated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Favorites Tab -->
+    <section class="favorites tab-content" id="favoritesTab">
+        <div class="favorites-header">
+            <h2>Your Favorites</h2>
+            <p>Items you've loved and saved</p>
+        </div>
+        <div class="favorites-grid" id="favoritesGrid">
+            <!-- Favorites will be populated by JavaScript -->
+        </div>
+        <div class="empty-favorites" id="emptyFavorites">
+            <i class="fas fa-heart-broken"></i>
+            <h3>No favorites yet</h3>
+            <p>Start adding items to your favorites by tapping the heart icon</p>
+        </div>
+    </section>
+
+    <!-- Profile Tab -->
+    <section class="profile tab-content" id="profileTab">
+        <div class="profile-header">
+            <div class="profile-avatar">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <h2>Welcome Back!</h2>
+            <p>Manage your account and preferences</p>
+        </div>
+        
+        <div class="profile-sections">
+            <div class="profile-section">
+                <h3>Personal Information</h3>
+                <div class="profile-item">
+                    <i class="fas fa-user"></i>
+                    <span>John Doe</span>
+                    <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                </div>
+                <div class="profile-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>john.doe@email.com</span>
+                    <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                </div>
+                <div class="profile-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+1 (555) 123-4567</span>
+                    <button class="edit-btn"><i class="fas fa-edit"></i></button>
+                </div>
+            </div>
+
+            <div class="profile-section">
+                <h3>Preferences</h3>
+                <div class="preference-item">
+                    <span>Push Notifications</span>
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                <div class="preference-item">
+                    <span>Email Updates</span>
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                </div>
+                <div class="preference-item">
+                    <span>Dark Mode</span>
+                    <label class="switch">
+                        <input type="checkbox">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="profile-section">
+                <h3>Order History</h3>
+                <div class="order-history">
+                    <div class="order-item">
+                        <div class="order-info">
+                            <h4>Order #1234</h4>
+                            <p>2x Espresso, 1x Croissant</p>
+                            <span class="order-date">Dec 15, 2024</span>
+                        </div>
+                        <span class="order-status completed">Completed</span>
+                    </div>
+                    <div class="order-item">
+                        <div class="order-info">
+                            <h4>Order #1233</h4>
+                            <p>1x Cappuccino, 1x Muffin</p>
+                            <span class="order-date">Dec 12, 2024</span>
+                        </div>
+                        <span class="order-status completed">Completed</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-actions">
+                <button class="profile-btn primary">
+                    <i class="fas fa-cog"></i>
+                    Settings
+                </button>
+                <button class="profile-btn secondary">
+                    <i class="fas fa-question-circle"></i>
+                    Help & Support
+                </button>
+                <button class="profile-btn danger">
+                    <i class="fas fa-sign-out-alt"></i>
+                    Sign Out
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="offers">
+        <div class="offer-card">
+            <div class="offer-content">
+                <h3>Happy Hour</h3>
+                <p>50% off on all beverages</p>
+                <span class="offer-time">2:00 PM - 5:00 PM</span>
+            </div>
+            <div class="offer-image">
+                <i class="fas fa-clock"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+        <div class="nav-item active">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-list"></i>
+            <span>Menu</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-heart"></i>
+            <span>Favorites</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-user"></i>
+            <span>Profile</span>
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be populated by JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-amount">$0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="openCheckout()">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
